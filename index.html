@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 5 Lab - Event Handlers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Week 5 Lab - Event Handlers</h1>
+
+    <form id="labForm">
+      <div class="field">
+        <label for="deliveryType">Choose an option:</label>
+        <select id="deliveryType" name="deliveryType">
+          <option value="">-- Select one --</option>
+          <option value="pickup">Pickup</option>
+          <option value="delivery">Delivery</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Hidden checkbox + label -->
+      <div class="field hidden" id="extraOptionWrap">
+        <input type="checkbox" id="extraOption" name="extraOption" />
+        <label for="extraOption">I agree to the extra delivery instructions</label>
+      </div>
+
+      <div class="field">
+        <label for="textInput">Type something and press Enter:</label>
+        <input id="textInput" type="text" placeholder="Press Enter inside here..." />
+      </div>
+    </form>
+  </main>
+
+  <!--script tag above closing body -->
+  <script src="script.js"></script>
+</body>
+</html>
